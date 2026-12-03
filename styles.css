@@ -1,0 +1,189 @@
+/* ==========================================================
+   styles.css - Fall Harvest Game Night invitation
+   Used by index.html, details.html and rsvp.html
+   Sections: 1 Variables, 2 Base, 3 Header and nav, 4 Layout,
+             5 Table, 6 Form, 7 Footer, 8 Phones (media query)
+   ========================================================== */
+
+/* 1. COLOR PALETTE (all text/background pairs pass WCAG AA) */
+:root {
+  --cream: #fbf3e2;       /* page background */
+  --parchment: #f4e3c1;   /* cards and table stripes (matches poster) */
+  --brown-dark: #3b1f08;  /* body text, 13:1 on cream */
+  --pumpkin: #8a4b12;     /* links, borders, buttons, 6:1 on cream */
+  --leaf-green: #3f5b2e;  /* accent for headings and success */
+  --gold: #e0a93b;        /* decorative accents only */
+}
+
+/* 2. BASE: fonts, sizes in rem, line-height */
+html {
+  font-size: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--cream);
+  color: var(--brown-dark);
+  font-family: "Lora", Georgia, serif;
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+
+h1,
+h2 {
+  font-family: "Playfair Display", Georgia, serif;
+  line-height: 1.2;
+}
+
+h2 {
+  color: var(--leaf-green);
+  font-size: 1.75rem;
+  border-bottom: 3px solid var(--gold);
+  padding-bottom: 0.25rem;
+}
+
+a {
+  color: var(--pumpkin);
+}
+
+a:hover {
+  color: var(--leaf-green);
+}
+
+/* Images shrink to fit small screens */
+img {
+  max-width: 100%;
+  height: auto;
+  border: 4px solid var(--pumpkin);
+  border-radius: 0.75rem;
+}
+
+/* 3. HEADER (hero with gradient) AND NAV (Flexbox) */
+header {
+  background: linear-gradient(135deg, #4a2406 0%, #7a410f 55%, #8a4b12 100%);
+  color: #ffffff;
+  text-align: center;
+  padding: 2.5rem 0 0;
+}
+
+header h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2.75rem;
+}
+
+header p {
+  margin: 0 auto 1.5rem;
+  padding: 0 1rem;
+  max-width: 36rem;
+  font-size: 1.2rem;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0.75rem 0;
+  background-color: rgba(0, 0, 0, 0.25);
+}
+
+nav a {
+  display: block;
+  padding: 0.5rem 1.25rem;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 2rem;
+}
+
+nav a:hover {
+  background-color: var(--gold);
+  color: var(--brown-dark);
+}
+
+/* 4. LAYOUT: centered main, sections as cards, Grid for info cards */
+main {
+  max-width: 50rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+main section {
+  background-color: #ffffff;
+  border: 2px solid var(--parchment);
+  border-radius: 1rem;
+  padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0;
+  box-shadow: 0 2px 6px rgba(59, 31, 8, 0.15);
+}
+
+main section img {
+  display: block;
+  margin: 0 auto 1rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background-color: var(--parchment);
+  border-left: 6px solid var(--pumpkin);
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  margin: 0;
+}
+
+/* 5. TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.5rem;
+}
+
+caption {
+  font-weight: bold;
+  text-align: left;
+  padding-bottom: 0.5rem;
+}
+
+th,
+td {
+  padding: 0.75rem;
+  text-align: left;
+  border: 1px solid var(--pumpkin);
+}
+
+th {
+  background-color: var(--pumpkin);
+  color: #ffffff;
+}
+
+tbody tr:nth-child(even) {
+  background-color: var(--parchment);
+}
+
+tbody tr:hover {
+  background-color: #efd49a;
+}
+
+/* 6. RSVP FORM */
+label {
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 0.25rem;
+  padding: 0.6rem;
+  border: 2px solid var(--pumpkin);
+  border-radius:

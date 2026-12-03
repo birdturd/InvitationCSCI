@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fall Harvest Game Night | RSVP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>RSVP</h1>
+    <p>Please reply by Saturday, November 7, 2026.</p>
+    <nav>
+      <ul>
+        <li><a href="index.html">Invitation</a></li>
+        <li><a href="details.html">Details &amp; Directions</a></li>
+        <li><a href="rsvp.html">RSVP</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Tell Us You Are Coming</h2>
+      <form action="#" method="get">
+        <p>
+          <label for="fullname">Your name:</label>
+          <input type="text" id="fullname" name="fullname">
+        </p>
+
+        <p>
+          <label for="email">Email address:</label>
+          <input type="email" id="email" name="email">
+        </p>
+
+        <p>
+          <label for="guests">Number of guests (including you):</label>
+          <input type="number" id="guests" name="guests" min="1" max="6">
+        </p>
+
+        <p>
+          <label for="arrival">Date you are responding:</label>
+          <input type="date" id="arrival" name="arrival">
+        </p>
+
+        <fieldset>
+          <legend>Will you attend?</legend>
+          <span class="option"><input type="radio" id="attend-yes" name="attending" value="yes"> <label for="attend-yes">Yes, count me in</label></span>
+          <span class="option"><input type="radio" id="attend-no" name="attending" value="no"> <label for="attend-no">No, I cannot make it</label></span>
+        </fieldset>
+
+        <fieldset>
+          <legend>Which games are you most excited for?</legend>
+          <span class="option"><input type="checkbox" id="game-board" name="games" value="board"> <label for="game-board">Board games</label></span>
+          <span class="option"><input type="checkbox" id="game-card" name="games" value="cards"> <label for="game-card">Card games</label></span>
+          <span class="option"><input type="checkbox" id="game-tournament" name="games" value="tournament"> <label for="game-tournament">The tournament</label></span>
+        </fieldset>
+
+        <p>
+          <label for="dish">Potluck dish you will bring:</label>
+          <select id="dish" name="dish">
+            <option value="main">Main dish</option>
+            <option value="side">Side dish</option>
+            <option value="dessert">Dessert</option>
+            <option value="drinks">Drinks</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="notes">Dietary needs or a message for the host:</label><br>
+          <textarea id="notes" name="notes" rows="4" cols="40"></textarea>
+        </p>
+
+        <p><button type="submit">Send</button></p>
+        <p id="preview" class="preview"></p>
+      </form>
+      <p id="message" class="message" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Thank you for replying. Cannot wait to see you!</p>
+  </footer>
+</body>
+</html>
